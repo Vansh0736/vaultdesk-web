@@ -21,9 +21,6 @@ import { VaultFilm } from "@/components/site/VaultFilm";
 import { ProductOverview } from "@/components/site/ProductOverview";
 import { PlatformTabs } from "@/components/site/PlatformTabs";
 import { ChamberRoles } from "@/components/site/ChamberRoles";
-// CDN pointers written by `lovable-assets`; `.url` is the hosted file's address.
-import filmAsset from "@/assets/vaultdesk-legal-film.mp4.asset.json";
-import filmPoster from "@/assets/vaultdesk-film-poster.png.asset.json";
 import { ClipReveal, MaskText, Parallax, Reveal } from "@/components/site/Motion";
 
 export const Route = createFileRoute("/")({
@@ -74,8 +71,8 @@ function Index() {
       <Hero />
       <ProductOverview />
       <VaultFilm
-        src={filmAsset.url}
-        poster={filmPoster.url}
+        src="/vaultdesk-film.mp4"
+        poster="/vaultdesk-film-poster.png"
         captions="/vaultdesk-film-captions.vtt"
       />
       <PlatformTabs />
