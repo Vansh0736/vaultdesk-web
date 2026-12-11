@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- VaultDesk: inscriptional Roman capital V, with no dial or dot. -->
+  <rect width="64" height="64" rx="12" fill="#0b0b0b"/>
+  <path d="M13 14h17v5h-4l7 27 7-27h-4v-5h15v5h-3L39 52h-12L11 19h-3v-5h5Z" fill="#fffdf8"/>
+</svg>
