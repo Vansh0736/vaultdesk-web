@@ -9,7 +9,7 @@ import { PageHero } from "@/components/site/PageHero";
 import { Reveal } from "@/components/site/Motion";
 import { Button } from "@/components/ui/button";
 
-const CONTACT_EMAIL = "hello@vaultdesk.in"; // placeholder — change me
+const CONTACT_EMAIL = "vansh@vaultdesk.in";
 
 export const Route = createFileRoute("/contact")({
   head: () => ({
